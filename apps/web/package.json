@@ -1,0 +1,32 @@
+{
+  "name": "@docuflow/web",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start --web",
+    "web": "expo start --web",
+    "build": "expo export --platform web",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "^58.0.19",
+    "@expo/vector-icons": "^15.1.1",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@tanstack/react-query": "^5.108.9",
+    "expo": "^58.1.4",
+    "expo-document-picker": "^58.0.5",
+    "expo-status-bar": "^58.0.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-paper": "^5.15.5",
+    "react-native-safe-area-context": "^5.11.1",
+    "react-native-svg": "15.16.0",
+    "react-native-web": "~0.21.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "~5.9"
+  }
+}

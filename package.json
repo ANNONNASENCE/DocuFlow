@@ -1,0 +1,10 @@
+{
+  "name": "docuflow",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "api": "npm run dev -w @docuflow/api",
+    "web": "npm run web -w @docuflow/web",
+    "test": "npm run test -w @docuflow/api"
+  }
+}

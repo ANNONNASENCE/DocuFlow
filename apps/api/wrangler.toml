@@ -1,0 +1,15 @@
+name = "docuflow-api"
+main = "src/index.ts"
+compatibility_date = "2025-06-01"
+compatibility_flags = ["nodejs_compat"]   # wajib: driver postgres-js butuh ini
+
+# Nilai non-rahasia
+[vars]
+SUPABASE_URL = "https://iaawdffjhxserbwuetpl.storage.supabase.co"
+SUPABASE_BUCKET = "docuflow_files"
+CORS_ORIGIN = "https://docuflow.trisetyo.my.id"   # beberapa origin: pisahkan dengan koma
+ALLOW_REGISTRATION = "true"
+
+# Pemindaian dokumen kedaluwarsa tiap hari 01:00 UTC
+[triggers]
+crons = ["0 1 * * *"]

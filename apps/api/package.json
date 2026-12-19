@@ -1,0 +1,35 @@
+{
+  "name": "@docuflow/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "dev:node": "tsx --env-file=.env src/node.ts",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate --config drizzle.config.ts",
+    "db:generate:pg": "drizzle-kit generate --config drizzle.pg.config.ts",
+    "db:migrate:local": "wrangler d1 migrations apply docuflow --local",
+    "db:migrate:remote": "wrangler d1 migrations apply docuflow --remote",
+    "db:migrate:pg": "drizzle-kit migrate --config drizzle.pg.config.ts",
+    "seed:sql": "tsx scripts/gen-seed.ts",
+    "test": "tsx test/smoke.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.0",
+    "@hono/zod-validator": "^0.7.0",
+    "drizzle-orm": "^0.45.0",
+    "hono": "^4.7.0",
+    "postgres": "^3.4.5",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "@libsql/client": "^0.15.0",
+    "@types/node": "^22.0.0",
+    "drizzle-kit": "^0.31.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^4.0.0"
+  }
+}
